@@ -1,0 +1,197 @@
+# Ingestion quality report
+
+## eu
+- sections: 20
+- characters: 26977
+- noise lines removed: 43
+- WARNING: very short sections: eu-019
+- WARNING: long sections (chunking will split them): eu-001
+
+Headings detected:
+- eu-001 p.1-3: Preamble (recitals, explanatory)
+- eu-002 p.3-3: Article 1: Subject
+- eu-003 p.3-4: Article 2: Definitions
+- eu-004 p.4-5: Article 3: Scope
+- eu-005 p.5-5: Article 4: Denied boarding
+- eu-006 p.5-6: Article 5: Cancellation
+- eu-007 p.6-6: Article 6: Delay
+- eu-008 p.6-7: Article 7: Right to compensation
+- eu-009 p.7-7: Article 8: Right to reimbursement or re-routing
+- eu-010 p.7-8: Article 9: Right to care
+- eu-011 p.8-8: Article 10: Upgrading and downgrading
+- eu-012 p.8-8: Article 11: Persons with reduced mobility or special needs
+- eu-013 p.8-8: Article 12: Further compensation
+- eu-014 p.8-8: Article 13: Right of redress
+- eu-015 p.9-9: Article 14: Obligation to inform passengers of their rights
+- eu-016 p.9-9: Article 15: Exclusion of waiver
+- eu-017 p.9-9: Article 16: Infringements
+- eu-018 p.9-10: Article 17: Report
+- eu-019 p.10-10: Article 18: Repeal
+- eu-020 p.10-10: Article 19: Entry into force
+
+Removed lines (check that nothing useful is here):
+- 'Official Journal of the European Union 17.2.2004 EN' x10
+- 'Regulation (EC) No 261/2004 - Official Journal of the European Union, L 46, 17.2.2004' x10
+- '[Official Journal L 46/1]' x1
+- 'E, 11.12.2003, p. 443), Council Common Position of 18 March 2003 (OJ C 125 E, 27.5.2003, p. 63) and' x1
+- 'Position of the European Parliament of 3 July 2003. Legislative Resolution of the European Parliament' x1
+- 'of 18 December 2003 and Council Decision of 26 January 2004. (4) OJ L 36, 8.2.1991, p. 5.' x1
+- 'PDF page 1' x1
+- '(1) OJ C 103 E, 30.4.2002, p. 225 and OJ C 71 E, 25.3.2003, p. 188. (2) OJ C 241, 7.10.2002, p. 29. (3) Opinion of the European' x1
+- 'Parliament of 24 October 2002 (OJ C 300' x1
+- '[Official Journal L 46/2]' x1
+- 'PDF page 2' x1
+- '[Official Journal L 46/3]' x1
+- 'PDF page 3' x1
+- 'PDF page 4' x1
+- '(1) OJ L 240, 24.8.1992, p. 1. (2) OJ L 158, 23.6.1990, p. 59.' x1
+- '[Official Journal L 46/4]' x1
+- 'PDF page 5' x1
+- '[Official Journal L 46/5]' x1
+- 'PDF page 6' x1
+- 'PDF page 7' x1
+- '[Official Journal L 46/6]' x1
+- 'PDF page 8' x1
+- '[Official Journal L 46/7]' x1
+- 'PDF page 9' x1
+- 'PDF page 10' x1
+
+## canada
+- sections: 38
+- characters: 32029
+- noise lines removed: 36
+- no warnings
+
+Headings detected:
+- canada-001 p.3-3: 1. Introduction
+- canada-002 p.4-4: 2. Types of flight delays and cancellations
+- canada-003 p.4-4: 2. Types of flight delays and cancellations > Within the airline's control
+- canada-004 p.4-4: 2. Types of flight delays and cancellations > Within the airline's control, but required for safety
+- canada-005 p.5-5: 2. Types of flight delays and cancellations > Outside the airline's control
+- canada-006 p.5-5: 3. Obligations: Situations within the airline's control
+- canada-007 p.5-6: 3. Obligations: Situations within the airline's control > Communicating with passengers during a Disruption
+- canada-008 p.6-6: 3. Obligations: Situations within the airline's control > Communicating with passengers during a Disruption > Communication Guide:
+- canada-009 p.6-6: 3. Obligations: Situations within the airline's control > Assistance
+- canada-010 p.6-7: 3. Obligations: Situations within the airline's control > Assistance > Reasonable amount of food and drink
+- canada-011 p.7-7: 3. Obligations: Situations within the airline's control > Assistance > Access to means of communication
+- canada-012 p.7-7: 3. Obligations: Situations within the airline's control > Assistance > Overnight accommodation
+- canada-013 p.7-8: 3. Obligations: Situations within the airline's control > Assistance > Overnight accommodation > Example:
+- canada-014 p.8-8: 3. Obligations: Situations within the airline's control > Assistance > Refusing or limiting the assistance
+- canada-015 p.8-9: 3. Obligations: Situations within the airline's control > Assistance > Alternate travel arrangements and refunds
+- canada-016 p.9-9: 3. Obligations: Situations within the airline's control > Assistance > Alternate travel arrangements and refunds > About large and small airlines
+- canada-017 p.9-10: 3. Obligations: Situations within the airline's control > Assistance > Alternate travel arrangements and refunds > Large airlines
+- canada-018 p.10-10: 3. Obligations: Situations within the airline's control > Assistance > Alternate travel arrangements and refunds > Large airlines > Reasonable route: Example
+- canada-019 p.10-11: 3. Obligations: Situations within the airline's control > Assistance > Alternate travel arrangements and refunds > Small airlines
+- canada-020 p.11-11: 3. Obligations: Situations within the airline's control > Assistance > Alternate travel arrangements and refunds > Small airlines > Comparable conditions and services
+- canada-021 p.11-11: 3. Obligations: Situations within the airline's control > Assistance > Diversions
+- canada-022 p.11-12: 3. Obligations: Situations within the airline's control > Assistance > Refund
+- canada-023 p.12-12: 3. Obligations: Situations within the airline's control > Assistance > Form of refund
+- canada-024 p.12-13: 3. Obligations: Situations within the airline's control > Assistance > Compensation
+- canada-025 p.13-13: 3. Obligations: Situations within the airline's control > Claims for compensation
+- canada-026 p.14-14: 3. Obligations: Situations within the airline's control > Claims for compensation > Making a claim using representation
+- canada-027 p.14-14: 3. Obligations: Situations within the airline's control > Claims for compensation > Making the compensation payment:
+- canada-028 p.14-15: 3. Obligations: Situations within the airline's control > Claims for compensation > Rejecting a claim for compensation:
+- canada-029 p.15-15: 3. Obligations: Situations within the airline's control > Claims for compensation > Rejecting a claim for compensation: > Multiple reasons and multiple flight disruptions
+- canada-030 p.16-16: 3. Obligations: Situations within the airline's control > Claims for compensation > Rejecting a claim for compensation: > Tip for passengers
+- canada-031 p.16-16: 4. Obligations: Situations within the airline's control, but required for safety
+- canada-032 p.16-16: 5. Obligations: Situations outside the airline's control
+- canada-033 p.17-17: 5. Obligations: Situations outside the airline's control > Alternate travel arrangements
+- canada-034 p.17-17: 5. Obligations: Situations outside the airline's control > Alternate travel arrangements > Large airlines
+- canada-035 p.18-18: 5. Obligations: Situations outside the airline's control > Alternate travel arrangements > Small airlines
+- canada-036 p.18-18: 5. Obligations: Situations outside the airline's control > Alternate travel arrangements > Refunds
+- canada-037 p.19-19: 6. Complaints to the CTA
+- canada-038 p.20-20: 6. Complaints to the CTA > Recommended practice – information to provide the CTA in the event of a complaint
+
+Removed lines (check that nothing useful is here):
+- 'Canadian Transportation Agency — Flight delays and cancellations: A guide' x18
+- '3' x1
+- '4' x1
+- '5' x1
+- '6' x1
+- '7' x1
+- '8' x1
+- '9' x1
+- '10' x1
+- '11' x1
+- '12' x1
+- '13' x1
+- '14' x1
+- '15' x1
+- '16' x1
+- '17' x1
+- '18' x1
+- '19' x1
+- '20' x1
+
+## uk
+- sections: 33
+- characters: 21951
+- noise lines removed: 89
+- no warnings
+
+Headings detected:
+- uk-001 p.1-1: 1. Scope: Which Flights Are Covered
+- uk-002 p.1-2: 2. Booking Rights > 2.1 Terms, prices and charges
+- uk-003 p.2-2: 2. Booking Rights > 2.2 Financial protection
+- uk-004 p.2-2: 2. Booking Rights > 2.3 Check before you book
+- uk-005 p.2-3: 3. Before and During the Journey (Passenger Responsibilities) > 3.1 Documents and entry requirements
+- uk-006 p.3-3: 3. Before and During the Journey (Passenger Responsibilities) > 3.2 Check-in and airport
+- uk-007 p.3-3: 3. Before and During the Journey (Passenger Responsibilities) > 3.3 Conduct and safety
+- uk-008 p.3-3: 3. Before and During the Journey (Passenger Responsibilities) > 3.4 Arrival and border control
+- uk-009 p.4-4: 4. What If Things Go Wrong? (Core Passenger Rights) > 4.1 Right to information
+- uk-010 p.4-4: 4. What If Things Go Wrong? (Core Passenger Rights) > 4.2 Delayed flights > Care and support (for significant delay):
+- uk-011 p.4-4: 4. What If Things Go Wrong? (Core Passenger Rights) > 4.2 Delayed flights > Compensation (arrival more than 3 hours late, not caused by extraordinary circumstances):
+- uk-012 p.4-5: 4. What If Things Go Wrong? (Core Passenger Rights) > 4.3 Cancelled flights
+- uk-013 p.5-5: 4. What If Things Go Wrong? (Core Passenger Rights) > 4.3 Cancelled flights > Compensation for notice of 7 to 14 days:
+- uk-014 p.5-5: 4. What If Things Go Wrong? (Core Passenger Rights) > 4.3 Cancelled flights > Compensation for less than 7 days' notice:
+- uk-015 p.6-6: 4. What If Things Go Wrong? (Core Passenger Rights) > 4.4 Extraordinary circumstances
+- uk-016 p.6-6: 4. What If Things Go Wrong? (Core Passenger Rights) > 4.5 Denied boarding (overbooking)
+- uk-017 p.6-6: 4. What If Things Go Wrong? (Core Passenger Rights) > 4.5 Denied boarding (overbooking) > Compensation for denied boarding:
+- uk-018 p.6-7: 4. What If Things Go Wrong? (Core Passenger Rights) > 4.6 Package holidays
+- uk-019 p.7-7: 4. What If Things Go Wrong? (Core Passenger Rights) > 4.7 Missed connecting flights
+- uk-020 p.7-7: 4. What If Things Go Wrong? (Core Passenger Rights) > 4.8 Baggage: lost, damaged or delayed
+- uk-021 p.7-8: 4. What If Things Go Wrong? (Core Passenger Rights) > 4.9 Mobility equipment damaged or lost
+- uk-022 p.8-8: 4. What If Things Go Wrong? (Core Passenger Rights) > 4.10 Airline or package organiser insolvency
+- uk-023 p.8-8: 4. What If Things Go Wrong? (Core Passenger Rights) > 4.11 How to make a claim
+- uk-024 p.8-8: 4. What If Things Go Wrong? (Core Passenger Rights) > 4.12 Complaints and dispute resolution
+- uk-025 p.8-9: 4. What If Things Go Wrong? (Core Passenger Rights) > 4.12 Complaints and dispute resolution > Step 2: If unsatisfied, or no reply within 8 weeks, use one of these routes:
+- uk-026 p.9-9: 5. Accessibility: Support for Disabled Passengers and Passengers with Reduced Mobility (PRM) > 5.1 Legal basis
+- uk-027 p.9-10: 5. Accessibility: Support for Disabled Passengers and Passengers with Reduced Mobility (PRM) > 5.2 Free assistance
+- uk-028 p.10-10: 5. Accessibility: Support for Disabled Passengers and Passengers with Reduced Mobility (PRM) > 5.3 How to arrange assistance
+- uk-029 p.10-10: 5. Accessibility: Support for Disabled Passengers and Passengers with Reduced Mobility (PRM) > 5.4 Mobility equipment
+- uk-030 p.10-10: 5. Accessibility: Support for Disabled Passengers and Passengers with Reduced Mobility (PRM) > 5.5 Medical equipment and medication
+- uk-031 p.11-11: 5. Accessibility: Support for Disabled Passengers and Passengers with Reduced Mobility (PRM) > 5.6 Assistance dogs
+- uk-032 p.11-11: 5. Accessibility: Support for Disabled Passengers and Passengers with Reduced Mobility (PRM) > 5.7 Other support
+- uk-033 p.11-11: 5. Accessibility: Support for Disabled Passengers and Passengers with Reduced Mobility (PRM) > 5.8 Arrival
+
+Removed lines (check that nothing useful is here):
+- '27/11/2026' x12
+- 'Air passenger travel guide (condensed) - GOV.UK' x12
+- 'Source: https://www.gov.uk/government/publications/air-passenger-travel-guide/air-passenger-travel-guide' x12
+- 'Source: Section 4, "What if things go wrong?", https://www.gov.uk/government/publications/air' x1
+- '-passenger-travel-guide/air-passenger-travel-guide#what-if-things-go-wrong' x1
+- '1' x1
+- 'Source: Section 2.1, https://www.gov.uk/government/publications/air-passenger-travel-guide/a' x1
+- 'ir-passenger-travel-guide#21-your-rights-when-booking' x1
+- 'Source: Section 2.2, https://www.gov.uk/government/publications/air-passenger-travel-guide/a' x1
+- 'ir-passenger-travel-guide#22-things-to-check-when-booking-and-before-you-travel' x1
+- '2' x1
+- 'Source: Section 3, https://www.gov.uk/government/publications/air-passenger-travel-guide/air-' x1
+- 'passenger-travel-guide#3-during-the-journey' x1
+- 'Source: Section 3.3 and 3.4, https://www.gov.uk/government/publications/air-passenger-travel' x1
+- '-guide/air-passenger-travel-guide#33-arrival-at-the-destination-airport' x1
+- '3' x1
+- 'Source: Section 4.1, https://www.gov.uk/government/publications/air-passenger-travel-guide/a' x1
+- 'ir-passenger-travel-guide#41-your-right-to-information-from-your-airline' x1
+- 'Source: Section 4.2, https://www.gov.uk/government/publications/air-passenger-travel-guide/a' x1
+- 'ir-passenger-travel-guide#42-your-rights-if-your-flight-is-delayed' x1
+- '4' x1
+- 'Source: Section 4.3, https://www.gov.uk/government/publications/air-passenger-travel-guide/a' x1
+- 'ir-passenger-travel-guide#43-your-rights-if-your-flight-is-cancelled' x1
+- '5' x1
+- 'Source: Section 4.4, https://www.gov.uk/government/publications/air-passenger-travel-guide/a' x1
+- 'ir-passenger-travel-guide#44-extraordinary-circumstances' x1
+- 'Source: Section 4.5, https://www.gov.uk/government/publications/air-passenger-travel-guide/a' x1
+- 'ir-passenger-travel-guide#45-your-rights-if-your-flight-is-overbooked-and-you-are-denied-boar' x1
+- 'ding' x1
+- '6' x1

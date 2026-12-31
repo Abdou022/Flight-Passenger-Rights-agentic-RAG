@@ -1,0 +1,5 @@
+uk: https://www.gov.uk/government/publications/air-passenger-travel-guide/air-passenger-travel-guide#what-if-things-go-wrong
+
+ca: https://otc-cta.gc.ca/sites/default/files/documents/flight_delays_and_cancellations_a_guide.pdf
+
+eu: https://eur-lex.europa.eu/resource.html?uri=cellar:439cd3a7-fd3c-4da7-8bf4-b0f60600c1d6.0004.02/DOC_1&format=PDF

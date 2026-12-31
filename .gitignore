@@ -1,0 +1,23 @@
+# Secrets: never commit
+.env
+
+# Local environments
+venv/
+.venv/
+
+# Generated (rebuild with the pipeline)
+data/chroma/
+__pycache__/
+*.pyc
+
+# Local traces and test cache
+traces/
+.pytest_cache/
+
+# Markdwon files
+rapport_agentic_final.tex
+code_guide.md
+AGENTIC_RAG_EXPLAINED.md
+CLAUDE.md
+progress.md
+design.md

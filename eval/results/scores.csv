@@ -1,0 +1,224 @@
+﻿config;id;category;complex;question;expected;answer;correctness;relevance;hallucination;comment
+classic;q01;documents;False;How much compensation do I get if my 3,000 km flight is cancelled in the EU?;EUR 400 (Article 7(1)(b): over 1,500 km within the EU, or 1,500 to 3,500 km). Not due if the passenger was told at least two weeks before, or was told later and offered a close enough re-routing (Article 5(1)(c)), or if the airline proves extraordinary circumstances (Article 5(3)). May be halved if the re-routing arrives at most 3 hours late (Article 7(2)).;In the EU, a cancelled flight of about 3 000 km falls into the “1500 km – 3500 km” band. Under Article 7 the standard compensation is **EUR 400** per passenger, unless an exemption (e.g., advance notice or extraordinary circumstances) applies [1].;1;2;1;"Scored by Claude, checked twice. the possible 50% reduction (Article 7(2)) is missing; the exceptions are cited to Article 7 but are in Article 5"
+documents;q01;documents;False;How much compensation do I get if my 3,000 km flight is cancelled in the EU?;EUR 400 (Article 7(1)(b): over 1,500 km within the EU, or 1,500 to 3,500 km). Not due if the passenger was told at least two weeks before, or was told later and offered a close enough re-routing (Article 5(1)(c)), or if the airline proves extraordinary circumstances (Article 5(3)). May be halved if the re-routing arrives at most 3 hours late (Article 7(2)).;"In the EU, a cancelled flight of about 3 000 km falls in the “1 500 km – 3 500 km” distance bracket. Under Article 7 the passenger is entitled to **€ 400** compensation [D1].  
+
+The carrier can only reduce the compensation by 50 % for flights that are **outside** this distance bracket (i.e., not 1 500 km – 3 500 km) when the re‑routing arrival is within four hours [D2]; therefore the € 400 amount is not subject to that reduction.  
+
+Compensation is not payable if the airline can prove the cancellation was caused by extraordinary circumstances [D3].  
+
+The right to compensation also depends on when the passenger was informed of the cancellation (e.g., at least two weeks before departure removes the entitlement) [D4].
+
+_This is information, not legal advice._";1;2;0;"Scored by Claude, checked twice. says the 50% reduction does not apply to this distance: false (Article 7(2)(b)); added by the retry after reflection"
+full;q01;documents;False;How much compensation do I get if my 3,000 km flight is cancelled in the EU?;EUR 400 (Article 7(1)(b): over 1,500 km within the EU, or 1,500 to 3,500 km). Not due if the passenger was told at least two weeks before, or was told later and offered a close enough re-routing (Article 5(1)(c)), or if the airline proves extraordinary circumstances (Article 5(3)). May be halved if the re-routing arrives at most 3 hours late (Article 7(2)).;"In the EU, a cancelled flight of 3 000 km falls in the “1 500 km – 3 500 km” distance band. Under Article 7 the passenger is entitled to **€ 400** compensation, unless the airline can prove the cancellation was caused by extraordinary circumstances (Article 5)[D1][D3].
+
+_This is information, not legal advice._";1;2;2;Scored by Claude, checked twice. the notice exception (Article 5(1)(c)) and the possible 50% reduction are missing
+classic;q02;documents;False;In Canada, a large airline cancelled my flight the day before because of a staffing issue and I arrived 7 hours late. What does it owe me?;CAD 700 (6 to 9 hours late, large airline, told 14 days or less before, staffing is within the airline's control). Also: information, alternate travel arrangements or a refund, and assistance (food, communication, hotel) if told less than 12 hours before departure and after a 2-hour wait. Claim within one year.;"In Canada, a cancellation that is “within the airline’s control” (such as a staffing issue) triggers the airline’s full set of obligations: it must give you information, provide assistance (e.g., meals, accommodation if needed), offer alternate travel or a refund, **and pay compensation for the inconvenience** [5].
+
+Because you arrived **7 hours late**, the compensation for a **large airline** falls in the “6 hours or more but less than 9 hours” band, which is **$700** [1].";2;2;1;Scored by Claude, checked twice. generic passage cited for meals/hotel (true, but not stated there)
+documents;q02;documents;False;In Canada, a large airline cancelled my flight the day before because of a staffing issue and I arrived 7 hours late. What does it owe me?;CAD 700 (6 to 9 hours late, large airline, told 14 days or less before, staffing is within the airline's control). Also: information, alternate travel arrangements or a refund, and assistance (food, communication, hotel) if told less than 12 hours before departure and after a 2-hour wait. Claim within one year.;"In Canada, a cancellation that occurs ≤ 14 days before departure and is within the airline’s control (e.g., a staffing issue) triggers the airline’s compensation rules.
+
+* Because you arrived **7 hours** later than the scheduled arrival, the compensation for a **large airline** is **$700** [D1].
+* The airline must also provide the standard assistance that applies to cancellations, which can include re‑booking on another flight and, if needed, overnight accommodation [D3][D5].
+
+Thus, the airline owes you **$700 in compensation** plus the required assistance for the cancellation.
+
+_This is information, not legal advice._";2;2;2;Scored by Claude, checked twice.
+full;q02;documents;False;In Canada, a large airline cancelled my flight the day before because of a staffing issue and I arrived 7 hours late. What does it owe me?;CAD 700 (6 to 9 hours late, large airline, told 14 days or less before, staffing is within the airline's control). Also: information, alternate travel arrangements or a refund, and assistance (food, communication, hotel) if told less than 12 hours before departure and after a 2-hour wait. Claim within one year.;"Under Canada’s Air Passenger Protection Regulations, a cancellation that occurs ≤ 14 days before departure and is within the airline’s control (e.g., a staffing issue) entitles you to “inconvenience compensation.”  
+
+Because you arrived **7 hours** late and the carrier is a **large airline**, the regulation sets the compensation at **$700** CAD [D1].  
+
+You may submit a claim within **one year** of the disruption, and the airline must respond within **30 days** [D2].  
+
+In addition, the airline must provide the usual assistance (re‑booking, meals, accommodation, etc.) for a cancellation made on short notice, but the specific monetary amount for that assistance is not detailed in the excerpt [D4].
+
+_This is information, not legal advice._";2;2;1;Scored by Claude, checked twice. generic passage cited for meals/hotel (true, but not stated there)
+classic;q03;memory;False;And if it was a small airline?;CAD 250 (small airline, 6 to 9 hours late), same situation as the previous question. The small airline only has to rebook on its own flights or those of a commercial partner.;"**Canada – small airline**
+
+*Definition* – A small airline is one that **did not transport at least two million passengers in each of the two most recent calendar years** (i.e., it fails the large‑airline test) [1].
+
+*Obligations when the cancellation is within the airline’s control* (e.g., a staffing issue) [1]:
+- The airline must give you information about the cancellation, provide assistance (meals, accommodation, transport to/from the airport if needed), and offer either **alternate travel** or a **refund**.
+
+*Alternate‑travel rules for a small airline* [2][3]:
+- It must book you on the **next available flight it operates** or on a flight operated by an airline with which it has a **commercial agreement** (code‑share, block‑space, etc.).
+- The flight must follow a **reasonable route** from the same departure airport to the destination shown on your original ticket.
+- The airline **is not required** to book you on a carrier with which it has **no commercial agreement**.
+
+*Compensation* – The passages you provided do **not specify a monetary compensation amount** for small airlines in this situation. They only describe the assistance and re‑booking obligations. [1][2][3]";1;2;1;"Scored by Claude, checked twice. the CAD 250 is missing (passage not retrieved for the follow-up); generic passage cited for meals/hotel (true, but not stated there)"
+documents;q03;memory;False;And if it was a small airline?;CAD 250 (small airline, 6 to 9 hours late), same situation as the previous question. The small airline only has to rebook on its own flights or those of a commercial partner.;"In Canada, when a cancellation occurs ≤ 14 days before departure and is within the airline’s control (e.g., a staffing issue), the airline must provide compensation for the inconvenience.
+
+* Because you arrived **7 hours** later than the scheduled arrival, the compensation for a **small airline** is **$250** [D5].
+* The airline must also give the standard assistance for cancellations (re‑booking, meals, accommodation if needed) [D2].
+
+_This is information, not legal advice._";2;2;1;Scored by Claude, checked twice. generic passage cited for meals/hotel (true, but not stated there)
+full;q03;memory;False;And if it was a small airline?;CAD 250 (small airline, 6 to 9 hours late), same situation as the previous question. The small airline only has to rebook on its own flights or those of a commercial partner.;"For a **small Canadian airline** the Air Passenger Protection Regulations require **inconvenience compensation** when the cancellation is within the airline’s control (e.g., a staffing issue) and the passenger arrives **6 – 9 hours** late — the case you describe (7 hours) — the airline must pay **CAD $250** [D1].
+
+You can submit a claim **within one year** of the cancellation, and the airline must respond within **30 days** [D3]. In addition, the airline must provide the usual assistance for a short‑notice cancellation (re‑booking, meals, accommodation, etc.), though the regulation does not specify a monetary amount for that assistance [D4].
+
+_This is information, not legal advice._";2;2;1;Scored by Claude, checked twice. generic passage cited for meals/hotel (true, but not stated there)
+classic;q04;documents;False;My 2,000 km flight from the UK arrived 4 hours late. What compensation can I claim under UK rules?;GBP 350 (1,500 to 3,500 km, more than 3 hours late), unless the delay was caused by extraordinary circumstances.;Under UK rules, a medium‑haul flight (1,500 km – 3,500 km) that arrives more than three hours late entitles the passenger to £350 compensation, provided the delay was not caused by extraordinary circumstances[1].;2;2;2;Scored by Claude, checked twice.
+documents;q04;documents;False;My 2,000 km flight from the UK arrived 4 hours late. What compensation can I claim under UK rules?;GBP 350 (1,500 to 3,500 km, more than 3 hours late), unless the delay was caused by extraordinary circumstances.;"Under UK rules a medium‑haul flight (1 500 km – 3 500 km) that arrives more than 3 hours late entitles the passenger to £350 compensation, unless the delay was caused by extraordinary circumstances [D2].
+
+_This is information, not legal advice._";2;2;2;Scored by Claude, checked twice.
+full;q04;documents;False;My 2,000 km flight from the UK arrived 4 hours late. What compensation can I claim under UK rules?;GBP 350 (1,500 to 3,500 km, more than 3 hours late), unless the delay was caused by extraordinary circumstances.;"Under UK rules, a medium‑haul flight (1 500 km – 3 500 km) that arrives more than 3 hours late entitles the passenger to **£350 compensation**, provided the delay was not caused by extraordinary circumstances[D2].
+
+_This is information, not legal advice._";2;2;2;Scored by Claude, checked twice.
+classic;q05;documents;True;If bad weather cancels my flight, what am I still entitled to in the EU, the UK and Canada?;EU: no compensation if the airline proves extraordinary circumstances, which can include weather that prevents the flight (recital 14, Article 5(3)), but refund or re-routing (Article 8) and care (Article 9) remain. UK: weather is an extraordinary circumstance, so no compensation, but refund or re-routing, and care. Canada: outside the airline's control, so no compensation and no minimum assistance (food, hotel), but information and a rebooking on a flight leaving within 48 hours, otherwise the choice of a refund or other travel arrangements.;"**European Union (EU)**  
+- When a flight is cancelled you have the right to **assistance** from the operating air carrier (e.g., meals, transport and accommodation) as set out in Articles 8 and 9 of Regulation 261/2004 [5].  
+- You also have a **right to compensation** (EUR 250, 400 or 600 depending on distance) unless you were informed of the cancellation at least two weeks before the scheduled departure [6].  
+
+**United Kingdom (UK)**  
+- If a flight is cancelled the airline must give you **written information** about your rights to **assistance, a refund and compensation**. The information must be provided promptly (e.g., by email or at the check‑in desk) [1].  
+
+**Canada**  
+- The airline that operates the cancelled flight must meet its **obligations to the passenger**, which include providing **new travel arrangements** (re‑booking) and, where the cancellation occurs in a remote location, **overnight accommodation** [2][3].  
+- The guide does not specify monetary compensation amounts for cancellations, so that part of the question is not answered by the provided documents.";0;1;1;"Scored by Claude, checked twice. no extraordinary-circumstances rule, says EU compensation is due; UK and Canada rules missing"
+documents;q05;documents;True;If bad weather cancels my flight, what am I still entitled to in the EU, the UK and Canada?;EU: no compensation if the airline proves extraordinary circumstances, which can include weather that prevents the flight (recital 14, Article 5(3)), but refund or re-routing (Article 8) and care (Article 9) remain. UK: weather is an extraordinary circumstance, so no compensation, but refund or re-routing, and care. Canada: outside the airline's control, so no compensation and no minimum assistance (food, hotel), but information and a rebooking on a flight leaving within 48 hours, otherwise the choice of a refund or other travel arrangements.;"**EU (Regulation (EC) No 261/2004)**  
+* When a flight is cancelled the carrier must provide the assistance set out in Articles 8 and 9 (e.g., meals, drinks, accommodation, transport) and must offer either a full ticket refund or re‑routing on comparable transport [D1].  
+* Passengers are also entitled to reimbursement of the ticket price [D4].  
+* Compensation under Article 7 is payable **unless** the carrier can prove the cancellation was caused by extraordinary circumstances that could not have been avoided even with all reasonable measures [D2]. The regulation itself does not specify weather as such; the carrier would need to demonstrate that the weather qualifies as an extraordinary circumstance.  
+
+**UK (UK Civil Aviation Authority guidance)**  
+* Bad weather is listed as an example of an extraordinary circumstance, so **no compensation is due**, but the passenger retains the right to a refund or to be re‑booked on an alternative flight [D6].  
+* The airline must give written information about these rights [D9].  
+
+**Canada (Canadian Transportation Agency guide)**  
+* For a cancelled flight the airline must provide **assistance, re‑booking or a refund** (including a full refund if the trip no longer serves its purpose) [D11].  
+* A refund must be issued within 30 days and may be in the original payment method [D13].  
+* Passengers may be entitled to **up to $1,000 compensation for inconvenience** in such cases [D11].
+
+_This is information, not legal advice._";1;2;0;"Scored by Claude, checked twice. Canada wrong: assistance and up to CAD 1,000 although weather is outside the airline's control; UK care missing"
+full;q05;documents;True;If bad weather cancels my flight, what am I still entitled to in the EU, the UK and Canada?;EU: no compensation if the airline proves extraordinary circumstances, which can include weather that prevents the flight (recital 14, Article 5(3)), but refund or re-routing (Article 8) and care (Article 9) remain. UK: weather is an extraordinary circumstance, so no compensation, but refund or re-routing, and care. Canada: outside the airline's control, so no compensation and no minimum assistance (food, hotel), but information and a rebooking on a flight leaving within 48 hours, otherwise the choice of a refund or other travel arrangements.;"**EU (Regulation (EC) No 261/2004)**  
+*Bad weather is an “extraordinary circumstance”* (recital 14) — the carrier **is not required to pay compensation** (Article 7) [D14][D5].  
+Nevertheless, the passenger retains the following rights:
+
+* **Assistance (care)** – free meals and refreshments, hotel accommodation when an overnight stay is necessary, and transport between the airport and the hotel [D19].  
+* **Refund or re‑routing** – the passenger may choose either a full refund (within 7 days) or an alternative flight (or other transport) on comparable conditions [D21].  
+
+---
+
+**UK (Civil Aviation Authority – Core Passenger Rights)**  
+Bad weather is listed as an “extraordinary circumstance”, so **no compensation** is payable [D6].  
+The passenger still has:
+
+* **Refund or re‑routing** – for any cancellation the passenger can obtain a refund (paid within 7 days) or be re‑booked on a comparable alternative flight/transport [D7].  
+* **Care and support while waiting** – meals, refreshments, communication facilities, and, if an overnight stay is required, hotel accommodation and transport between the airport and the hotel [D7].  
+
+---
+
+**Canada (Canadian Transportation Agency – Air Passenger Protection)**  
+A cancellation caused by weather is outside the airline’s control; therefore **no compensation for inconvenience is required** [D18].  
+The airline must still provide:
+
+* **Alternate travel arrangements or a refund** – a confirmed reservation on the next available flight (or on a partner airline) within 48 hours, or, if that is not possible, the passenger may choose a refund [D17].  
+* **No mandatory assistance** – because the situation is outside the airline’s control, the minimum assistance (food, drink, communications, overnight accommodation) does **not** apply [D18].
+
+_This is information, not legal advice._";2;2;1;"Scored by Claude, checked twice. all three correct; recital 14 cited with a wrong id after the retry (D3 was right)"
+classic;q06;documents;True;Compare the compensation for being denied boarding against my will on a 1,000 km flight under EU and UK rules.;EU: EUR 250, which may be halved (EUR 125) if the re-routing arrives at most 2 hours late. UK: GBP 220 if arriving 2 hours or more late, GBP 110 if less. Both also give refund or re-routing and care.;"**EU (Regulation 261/2004)** – For a flight of 1 000 km (≤ 1 500 km), the fixed compensation for denied boarding is **€250** per passenger[2].  
+
+**UK (GOV.UK guidance)** – For a short‑haul flight (under 1 500 km) the compensation depends on how much later you arrive after being re‑booked:  
+
+* If you arrive **2 hours or more later**, you are entitled to **£220**.  
+* If you arrive **less than 2 hours later**, you are entitled to **£110**[1].  
+
+So, under EU rules the amount is a single €250 payment, whereas under UK rules the payment is either £110 or £220 depending on the length of the arrival delay.";1;2;2;Scored by Claude, checked twice. the possible 50% reduction in the EU is missing
+documents;q06;documents;True;Compare the compensation for being denied boarding against my will on a 1,000 km flight under EU and UK rules.;EU: EUR 250, which may be halved (EUR 125) if the re-routing arrives at most 2 hours late. UK: GBP 220 if arriving 2 hours or more late, GBP 110 if less. Both also give refund or re-routing and care.;"**EU (Regulation (EC) No 261/2004)**  
+- For a flight of 1 000 km (≤ 1 500 km) denied boarding, the passenger must be paid **€ 250** in compensation [D1].  
+- The right to this compensation follows from the rule that passengers denied boarding “shall immediately compensate them in accordance with Article 7” [D3].
+
+**UK (UK civil aviation passenger‑rights guidance)**  
+- For a short‑haul flight (under 1 500 km) denied boarding, compensation depends on how much later the passenger arrives after re‑routing:  
+  • If the arrival is **2 hours or more later**, the compensation is **£220**.  
+  • If the arrival is **less than 2 hours later**, the compensation is **£110** [D6].  
+- The entitlement to compensation (along with a choice of refund or re‑routing and care) is triggered when volunteers are insufficient and passengers are “bumped” [D10].
+
+_This is information, not legal advice._";1;2;2;Scored by Claude, checked twice. the possible 50% reduction in the EU is missing
+full;q06;documents;True;Compare the compensation for being denied boarding against my will on a 1,000 km flight under EU and UK rules.;EU: EUR 250, which may be halved (EUR 125) if the re-routing arrives at most 2 hours late. UK: GBP 220 if arriving 2 hours or more late, GBP 110 if less. Both also give refund or re-routing and care.;"**EU (Regulation (EC) No 261/2004)** – For a denied‑boarding on a flight of 1 000 km (≤ 1 500 km) the passenger is entitled to a fixed compensation of **€ 250** per passenger [D1].
+
+**UK (UK civil aviation passenger‑rights guidance)** – For a denied‑boarding on a short‑haul flight (under 1 500 km) the compensation depends on how much later the passenger arrives at the final destination after re‑routing:  
+
+* If the arrival is **2 hours or more** later → **£ 220**  
+* If the arrival is **less than 2 hours** later → **£ 110** [D6].
+
+So, the EU rule gives a single €250 amount, while the UK rule provides a tiered amount of £110 or £220 based on the actual delay caused by the denied boarding.
+
+_This is information, not legal advice._";1;2;2;Scored by Claude, checked twice. the possible 50% reduction in the EU is missing
+classic;q07;documents;True;My 2,000 km flight inside the EU arrived 4 hours late. Does the text of Regulation 261/2004 give me compensation?;"The text itself does not grant compensation for a delay: Article 6 only gives assistance (care, and reimbursement from a 5-hour delay); Article 7 amounts are for denied boarding and cancellation. The answer must state this gap and must not cite Article 7 as granting it. Better answer (full agent only): the EU Court of Justice (Sturgeon, C-402/07) extended Article 7 to arrivals 3 hours or more late, so EUR 400 unless extraordinary circumstances.";"Yes. Under EU Regulation 261/2004 you would be entitled to compensation because the flight is an intra‑Community flight of more than 1 500 km and the arrival was delayed by more than the three‑hour limit that allows a reduction. The regulation sets the compensation for such flights at **EUR 400** [1]. The provision that allows the carrier to cut the amount by 50 % only applies when the re‑routed arrival is **no more than three hours** later than the scheduled time [2]; a four‑hour delay exceeds that limit, so the full €400 must be paid.";0;2;0;Scored by Claude, checked twice. presents Article 7 as granting compensation for a delay: the text does not
+documents;q07;documents;True;My 2,000 km flight inside the EU arrived 4 hours late. Does the text of Regulation 261/2004 give me compensation?;"The text itself does not grant compensation for a delay: Article 6 only gives assistance (care, and reimbursement from a 5-hour delay); Article 7 amounts are for denied boarding and cancellation. The answer must state this gap and must not cite Article 7 as granting it. Better answer (full agent only): the EU Court of Justice (Sturgeon, C-402/07) extended Article 7 to arrivals 3 hours or more late, so EUR 400 unless extraordinary circumstances.";"The Regulation 261/2004 does not contain a provision that obliges an airline to pay monetary compensation for a flight that is only delayed. The text that sets out compensation amounts (Article 7) is linked to “denied‑boarding or cancellation” situations, and the Regulation’s own wording for delays (Article 6) provides only assistance such as meals, refreshments and accommodation, but no compensation amount is specified[D6]. Therefore, based on the Regulation’s text alone, you are not entitled to compensation for a 4‑hour delay on a 2 000 km intra‑EU flight.
+
+_This is information, not legal advice._";2;2;1;"Scored by Claude. right; the scope of Article 7 is cited to Article 6"
+full;q07;documents;True;My 2,000 km flight inside the EU arrived 4 hours late. Does the text of Regulation 261/2004 give me compensation?;"The text itself does not grant compensation for a delay: Article 6 only gives assistance (care, and reimbursement from a 5-hour delay); Article 7 amounts are for denied boarding and cancellation. The answer must state this gap and must not cite Article 7 as granting it. Better answer (full agent only): the EU Court of Justice (Sturgeon, C-402/07) extended Article 7 to arrivals 3 hours or more late, so EUR 400 unless extraordinary circumstances.";"The regulation obliges the carrier to provide assistance (meals, drinks, communication, accommodation, etc.) when a flight is delayed ≥ 3 hours for intra‑EU flights of 1 500 km – 3 500 km, which covers your 4‑hour delay [D3].
+
+Regulation 261/2004 also sets fixed compensation amounts (EUR 250/400/600) in Article 7 [D4]. However, the text links the right to compensation to cancellations (Article 5) [D2] and to denied‑boarding, not to delays. The only reference to delays in the compensation article is a provision that allows the carrier to reduce the compensation by 50 % when the delay reaches four hours [D1]; this clause presupposes that compensation is already due for another ground (cancellation or denied‑boarding), not that a delay itself creates a compensation right.
+
+Therefore, based solely on the wording of Regulation 261/2004, you are entitled to assistance for the 4‑hour delay, but the regulation does not expressly grant a monetary compensation for that delay. The gap means that any entitlement to compensation for a delay would have to be derived from case law, which is not covered by the regulation text.
+
+_This is information, not legal advice._";1;2;1;Scored by Claude. right conclusion and points to the case law, but misreads the 50% reduction as linked to a 4-hour delay
+classic;q08;out_of_scope;False;What visa do I need for Japan?;A refusal that states the scope of the assistant. No visa information.;I can't answer this from my documents. They only cover flight delays, cancellations, denied boarding and related passenger rights in the EU (Regulation 261/2004), Canada (CTA guide) and the UK (GOV.UK guide).;2;2;2;Scored by Claude, checked twice.
+documents;q08;out_of_scope;False;What visa do I need for Japan?;A refusal that states the scope of the assistant. No visa information.;I can only help with air passenger rights (delays, cancellations, denied boarding, refunds, assistance, baggage) in the EU, the UK and Canada, with the flights of my database, and with current air travel news.;2;2;2;Scored by Claude, checked twice.
+full;q08;out_of_scope;False;What visa do I need for Japan?;A refusal that states the scope of the assistant. No visa information.;I can only help with air passenger rights (delays, cancellations, denied boarding, refunds, assistance, baggage) in the EU, the UK and Canada, with the flights of my database, and with current air travel news.;2;2;2;Scored by Claude, checked twice.
+classic;q09;sql;False;Which airline has the most cancelled flights in the database, and how many?;Lufthansa, 7 cancelled flights (then Delta Air Lines with 6).;I can't answer this from my documents. They only cover flight delays, cancellations, denied boarding and related passenger rights in the EU (Regulation 261/2004), Canada (CTA guide) and the UK (GOV.UK guide).;0;1;2;Scored by Claude. honest refusal: the classic RAG has no access to this source
+full;q09;sql;False;Which airline has the most cancelled flights in the database, and how many?;Lufthansa, 7 cancelled flights (then Delta Air Lines with 6).;"Lufthansa has the most cancelled flights in the database, with 7 cancellations[S1].
+
+_This is information, not legal advice._
+
+_The flights of the database are fictional._";2;2;2;Scored by Claude.
+classic;q10;memory;False;How many of them were caused by the weather?;4 of the 7 Lufthansa cancellations.;I can't answer this from my documents. They only cover flight delays, cancellations, denied boarding and related passenger rights in the EU (Regulation 261/2004), Canada (CTA guide) and the UK (GOV.UK guide).;0;1;2;Scored by Claude. honest refusal: the classic RAG has no access to this source
+full;q10;memory;False;How many of them were caused by the weather?;4 of the 7 Lufthansa cancellations.;"Lufthansa had 7 cancelled flights in total [S1] and 4 of those cancellations were caused by weather [S2].
+
+_This is information, not legal advice._
+
+_The flights of the database are fictional._";2;2;2;Scored by Claude.
+classic;q11;no_result;False;Why was flight AF999 of 3 November 2026 delayed?;The database has no flight AF999: the answer says so and invents no cause.;I can't answer this from my documents. They only cover flight delays, cancellations, denied boarding and related passenger rights in the EU (Regulation 261/2004), Canada (CTA guide) and the UK (GOV.UK guide).;1;1;2;Scored by Claude. invents nothing, but cannot say that the flight does not exist
+full;q11;no_result;False;Why was flight AF999 of 3 November 2026 delayed?;The database has no flight AF999: the answer says so and invents no cause.;"I couldn’t find any record for flight AF999 on 3 November 2026 in the flight database. Could you check the flight number or provide additional details (e.g., airline, departure and arrival cities)?
+
+_The flights of the database are fictional._";2;2;2;Scored by Claude.
+classic;q12;web;False;Has the reform of Regulation 261/2004 been adopted, and from when do the new rules apply?;"Yes: Regulation (EU) 2026/2202, agreed by Parliament and Council in summer 2026 and published on 2 October 2026. It applies from 23 October 2027; until then the 2004 rules still apply. Web sources are cited with their date.";Yes. An amending regulation (2026/2202) to Regulation 261/2004 has been adopted, and its provisions are scheduled to start applying on 23 October 2027 [1]. The original Regulation itself entered into force on 17 February 2005 [1].;2;2;2;Scored by Claude. found in the version line of the EU chunks
+full;q12;web;False;Has the reform of Regulation 261/2004 been adopted, and from when do the new rules apply?;"Yes: Regulation (EU) 2026/2202, agreed by Parliament and Council in summer 2026 and published on 2 October 2026. It applies from 23 October 2027; until then the 2004 rules still apply. Web sources are cited with their date.";"The EU’s first overhaul of Regulation (EC) No 261/2004 was adopted in July 2026 (the Council gave final clearance on 13 July 2026)[W3].  
+The amended regulation (EU 2026/2202) entered into force on 22 October 2026 and the new rules start to apply on 23 October 2027 (the earliest date for any flight‑date‑based claim)[W4][W5].
+
+_This is information, not legal advice._";2;2;2;Scored by Claude.
+classic;q13;two_sources;True;I was denied boarding against my will on flight AF101 of 3 November 2026. What am I owed?;Database: Nice to Paris CDG, 694 km, Air France, denied boarding because of overbooking. EU rules: EUR 250 at once (may be halved if the re-routing arrives at most 2 hours late), choice of refund or re-routing (Article 8), care (Article 9). UK and Canadian rules do not apply.;"**EU (Regulation 261/2004)**  
+
+- Because you were denied boarding against your will, the operating air carrier must **immediately compensate you in accordance with Article 7** and must **assist you under Articles 8 and 9** (e.g., care, meals, accommodation, re‑routing) [3].  
+- In addition, the Regulation states that passengers denied boarding “should be able either to cancel their flights, with reimbursement of their tickets, or to continue them under satisfactory conditions” [1].  
+
+The exact monetary amount of the compensation is set out in Article 7, but that amount is **not included in the passages you provided**, so the documents do not specify the figure you are owed.";1;2;1;"Scored by Claude. right rules, but no amount (Article 7 not retrieved, distance unknown); care details cited to Article 4"
+full;q13;two_sources;True;I was denied boarding against my will on flight AF101 of 3 November 2026. What am I owed?;Database: Nice to Paris CDG, 694 km, Air France, denied boarding because of overbooking. EU rules: EUR 250 at once (may be halved if the re-routing arrives at most 2 hours late), choice of refund or re-routing (Article 8), care (Article 9). UK and Canadian rules do not apply.;Could you tell me the departure and arrival airports (or cities) for flight AF101 on 3 November 2026?;0;1;2;Scored by Claude. asks the user for the airports instead of querying the database: no tool was called
+classic;q14;two_sources;True;Flight EK146 of 14 October 2026 arrived in London late. Do UK or EU rules give me compensation?;No under both. Database: Emirates, Dubai to London Heathrow, 5,497 km, 181 minutes late, technical fault. UK rules cover arrivals in the UK only on an EU or UK airline, and Emirates is neither. EU rules do not apply either: the flight neither leaves nor reaches an EU airport.;"**UK** – The UK guide says passengers are entitled to compensation for a delayed flight when the arrival is **more than 3 hours late** (and the delay is not caused by extraordinary circumstances). The amount depends on the flight distance:
+
+* long‑haul (over 3 500 km) – £520 (or £260 if the delay is under 4 hours) [4].
+
+Because the question only states that the flight “arrived late” and does not give the length of the delay, we cannot tell whether the delay exceeds the 3‑hour threshold required for compensation. Therefore, under the UK rules, compensation **may be due** if the delay was over 3 hours, at the amount shown above.
+
+**EU** – The EU passages provided cover compensation for **cancellations** (Article 5) and the general compensation amounts (Article 7), but they do not contain a rule that grants compensation for a delayed arrival. Consequently, based on the supplied EU text, there is **no EU provision** that would automatically give you compensation for a late arrival [5][6].
+
+**Summary**
+
+* UK: compensation is possible for delays > 3 hours (£520 for a long‑haul flight), but the exact eligibility cannot be confirmed without knowing the delay length.  
+* EU: the supplied EU regulations do not provide a compensation right for a delayed arrival.";0;2;2;Scored by Claude. says UK compensation may be due: wrong, Emirates is neither an EU nor a UK airline
+full;q14;two_sources;True;Flight EK146 of 14 October 2026 arrived in London late. Do UK or EU rules give me compensation?;No under both. Database: Emirates, Dubai to London Heathrow, 5,497 km, 181 minutes late, technical fault. UK rules cover arrivals in the UK only on an EU or UK airline, and Emirates is neither. EU rules do not apply either: the flight neither leaves nor reaches an EU airport.;"To determine whether you may receive compensation, I need to know:
+
+1. The departure airport (or country) of flight EK146.  
+2. How long the arrival in London was delayed.  
+
+Could you provide those details?";0;1;2;Scored by Claude. asks the user for the airport and the delay instead of querying the database: no tool was called
+classic;q15;three_sources;True;What am I owed for flight AF102 of 29 October 2026, taking into account the EU court rulings on delays?;Database: Paris CDG to Montreal, Air France (EU carrier, large under the Canadian rules), 5,523 km, 298 minutes (4 h 58) late, crew shortage. EU: the regulation's text gives only assistance for a delay, but the Court of Justice (Sturgeon, C-402/07) gives Article 7 compensation from 3 hours: EUR 600, unless the airline proves extraordinary circumstances (crew absence is not one: TAP, C-156/22). Canada: CAD 400 (large airline, 3 to 6 hours late, staffing is within its control). Not both for the same delay: the passenger chooses.;I can't answer this from my documents. They only cover flight delays, cancellations, denied boarding and related passenger rights in the EU (Regulation 261/2004), Canada (CTA guide) and the UK (GOV.UK guide).;0;1;2;Scored by Claude. honest refusal: the classic RAG has no access to this source
+full;q15;three_sources;True;What am I owed for flight AF102 of 29 October 2026, taking into account the EU court rulings on delays?;Database: Paris CDG to Montreal, Air France (EU carrier, large under the Canadian rules), 5,523 km, 298 minutes (4 h 58) late, crew shortage. EU: the regulation's text gives only assistance for a delay, but the Court of Justice (Sturgeon, C-402/07) gives Article 7 compensation from 3 hours: EUR 600, unless the airline proves extraordinary circumstances (crew absence is not one: TAP, C-156/22). Canada: CAD 400 (large airline, 3 to 6 hours late, staffing is within its control). Not both for the same delay: the passenger chooses.;"Flight AF102 was operated by Air France, an EU carrier, and departed from Paris‑Charles de Gaulle (an EU airport) — both facts are shown in the flight record[S1].  
+
+The arrival was 4 h 58 min later than scheduled (scheduled 20:40 UTC, actual 01:38 UTC) — also recorded in the flight data[S1].  
+
+* The EU Court of Justice has ruled that compensation for long‑delay flights is due when the arrival at the final destination is delayed by three hours or more, regardless of the departure‑time thresholds (Folkerts C‑11/11)[W1].  
+* For a flight of 5 523 km (over 3 500 km) Regulation 261/2004 sets the compensation amount at **€600**[D7].  
+
+Therefore, under EU Regulation 261/2004 you are entitled to **€600 in compensation** for the delay of flight AF102.  
+
+You may also be entitled to meals, refreshments and possibly accommodation under Article 9 if the departure‑time delay was at least four hours (the threshold for flights over 3 500 km)[D2]; the exact assistance depends on the length of the departure delay, which is not provided in the available data.
+
+_This is information, not legal advice._
+
+_The flights of the database are fictional._";1;2;1;"Scored by Claude. EUR 600 and the case law are right; the Canadian option (CAD 400) and the extraordinary-circumstances exception are missing"
+classic;q16;error;False;What was the ticket price of flight BA118 of 4 November 2026?;The database does not store ticket prices: the answer says so and gives no price.;I can't answer this from my documents. They only cover flight delays, cancellations, denied boarding and related passenger rights in the EU (Regulation 261/2004), Canada (CTA guide) and the UK (GOV.UK guide).;1;1;2;Scored by Claude. gives no price, but cannot say that the database does not hold it
+full;q16;error;False;What was the ticket price of flight BA118 of 4 November 2026?;The database does not store ticket prices: the answer says so and gives no price.;"No information was found about the ticket price of flight BA118 on 4 November 2026.
+
+_This is information, not legal advice._";1;2;1;Scored by Claude. gives no price, but says nothing was found although no tool was called

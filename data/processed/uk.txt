@@ -1,0 +1,204 @@
+=== uk-001 | p.1 | 1. Scope: Which Flights Are Covered
+UK law on air passenger rights applies to a flight if it meets at least one of these conditions:
+- It departs from an airport in the UK, on any airline.
+- It arrives at an airport in the UK, on an EU or UK airline.
+- It arrives at an airport in the EU, on a UK airline.
+The rules apply regardless of how the flight was booked.
+
+=== uk-002 | p.1 | 2. Booking Rights > 2.1 Terms, prices and charges
+- Terms and conditions must be available at booking, be clear and easy to find, and explain what to do about cancellations, date changes and rebooking.
+- Airlines must show a breakdown of all taxes, fees and compulsory charges included in the displayed price.
+- Optional extras (for example luggage allowance or seat selection) must be flagged clearly from the start of the booking process, and it must be possible to book without them.
+- No additional charges may be added for assistance for disabled or less mobile passengers, for carrying medical equipment, or for up to 2 pieces of mobility equipment per passenger.
+
+=== uk-003 | p.2 | 2. Booking Rights > 2.2 Financial protection
+- Package holidays that include a flight: typically protected under the Air Travel Organisers' Licensing (ATOL) scheme. An ATOL Certificate is issued as proof.
+- Flight-only sales: some flight-only sales through travel agents are ATOL-protected. Flights booked directly with scheduled airlines or airline ticket agents are not.
+- Credit card payments over £100: may be protected under the Consumer Credit Act (section 75).
+- Debit cards and credit cards under £100: may give refund rights under card industry "chargeback" schemes.
+
+=== uk-004 | p.2 | 2. Booking Rights > 2.3 Check before you book
+- Whether the ticket is fixed or flexible, and the cost of amending or cancelling.
+- Baggage allowance and fees, and extra charges for services such as in-flight meals or seat selection.
+- If the flight is part of a package, the package terms and conditions.
+- Which party is responsible: if booked directly with the airline, the airline resolves flight issues; if booked as part of a package, speak to the package operator first.
+
+=== uk-005 | p.2 | 3. Before and During the Journey (Passenger Responsibilities) > 3.1 Documents and entry requirements
+- Passengers are responsible for having all necessary travel documents (valid passport or travel document, visas, electronic travel authorisations, health documents where required).
+- Check the entry requirements for the destination country on the Foreign Office travel advice pages.
+- UK passport holders should check the rules for the EU and Schengen area, which changed after the UK left the EU.
+
+=== uk-006 | p.3 | 3. Before and During the Journey (Passenger Responsibilities) > 3.2 Check-in and airport
+- Check-in times vary by airline and destination. Confirm them in advance.
+- Online check-in is often free and may be required by the airline. Keep the boarding pass.
+- Allow enough time for check-in, bag drop, security and the departure gate. It is the passenger's responsibility to arrive on time. Arriving before check-in opens is not permitted.
+- Airlines may recommend a longer timeframe for disabled passengers and those with reduced mobility.
+
+=== uk-007 | p.3 | 3. Before and During the Journey (Passenger Responsibilities) > 3.3 Conduct and safety
+- Passengers must behave respectfully towards staff and other passengers.
+- Disruptive behaviour can lead to a fine, imprisonment, a lifetime airline ban or a criminal conviction. Diversion costs caused by a passenger's behaviour typically range from £10,000 to £80,000.
+- It is illegal to be drunk or under the influence of illegal drugs on an aircraft.
+- Passengers must listen to the safety briefing and read the safety information card on every flight.
+
+=== uk-008 | p.3 | 3. Before and During the Journey (Passenger Responsibilities) > 3.4 Arrival and border control
+- Passengers must show a passport and any required entry documents at border control. Keep passports with you, not in checked luggage.
+- Automatic eGates may be used by British citizens and nationals of listed countries (including EU countries, USA, Canada, Australia, Japan and others), aged 10 and over, with a passport that has a biometric symbol. Those aged 10 to 17 must be accompanied by an adult.
+- Customs: declare goods above the duty-free allowance, banned or restricted goods, goods for sale, and cash over £10,000 (or equivalent) when arriving from outside the EU.
+
+=== uk-009 | p.4 | 4. What If Things Go Wrong? (Core Passenger Rights) > 4.1 Right to information
+- If a flight is cancelled, delayed by at least 2 hours, or the passenger is denied boarding, the airline must provide written information on rights to assistance, refunds and compensation.
+- The information should be provided promptly (often by email, or at the check-in desk) and in an accessible format.
+- Airlines and airports should provide information on alternative dispute resolution (ADR) bodies they are members of.
+
+=== uk-010 | p.4 | 4. What If Things Go Wrong? (Core Passenger Rights) > 4.2 Delayed flights > Care and support (for significant delay):
+- Length of flight: Short-haul, under 1,500 km (e.g. Glasgow to Amsterdam) | Waiting time before care is due: More than 2 hours
+- Length of flight: Medium-haul, 1,500 km to 3,500 km (e.g. East Midlands to Marrakesh) | Waiting time before care is due: More than 3 hours
+- Length of flight: Long-haul, over 3,500 km (e.g. London to New York) | Waiting time before care is due: More than 4 hours Care and support includes meals and refreshments, a means to communicate (often by refunding call costs), overnight accommodation if needed, and transport to and from that accommodation. Only reasonable expenses are refunded if the airline cannot provide care. Luxury hotels and alcohol are unlikely to be reimbursed.
+
+=== uk-011 | p.4 | 4. What If Things Go Wrong? (Core Passenger Rights) > 4.2 Delayed flights > Compensation (arrival more than 3 hours late, not caused by extraordinary circumstances):
+- Length of flight: Short-haul, under 1,500 km | Compensation: £220
+- Length of flight: Medium-haul, 1,500 km to 3,500 km | Compensation: £350
+- Length of flight: Long-haul, over 3,500 km | Compensation: £520, or £260 if arriving with a delay under 4 hours Delays over 5 hours: the airline must offer a refund within 7 days and a return flight to the first point of departure, where applicable. A refund in vouchers is only possible if the passenger agrees. Passengers who still take the flight after a delay of 5 hours or more can claim compensation.
+
+=== uk-012 | p.4 | 4. What If Things Go Wrong? (Core Passenger Rights) > 4.3 Cancelled flights
+Refund or re-routing: For any cancellation, regardless of the reason, the passenger may choose between:
+- a refund paid within 7 days, plus a return flight to the first point of departure at the earliest opportunity (where applicable), or
+- re-routing under comparable conditions, which may be on another airline or mode of transport.
+Care and support: While waiting at the airport for an alternative flight, the passenger is entitled to meals, refreshments and communication. If an overnight stay is needed, hotel accommodation and transport between the airport and hotel are provided.
+Compensation: Available in addition to the refund or re-routing if:
+- the flight was cancelled within 14 days of its scheduled departure, and
+- the cancellation was not caused by extraordinary circumstances.
+No compensation is due if the passenger was told about the cancellation 7 to 14 days ahead and offered an alternative departing no more than 2 hours before the original time and arriving within 4 hours of the original arrival time. It is also not due if the passenger was told less than 7 days ahead and offered an alternative departing no more than 1 hour before and arriving within 2 hours of the original arrival time.
+
+=== uk-013 | p.5 | 4. What If Things Go Wrong? (Core Passenger Rights) > 4.3 Cancelled flights > Compensation for notice of 7 to 14 days:
+- Length of flight: Short-haul (under 1,500 km) | Length of disruption: Arrive 2 hours or more later | Compensation: £220
+- Length of flight: Short-haul (under 1,500 km) | Length of disruption: Arrive less than 2 hours later | Compensation: £110
+- Length of flight: Medium-haul (1,500 to 3,500 km) | Length of disruption: Depart more than 2 hours before the original flight and arrive 3 or more hours later | Compensation: £350
+- Length of flight: Medium-haul (1,500 to 3,500 km) | Length of disruption: Depart 2 hours before the original flight and arrive less than 3 hours later | Compensation: £175
+- Length of flight: Long-haul (over 3,500 km) | Length of disruption: Arrive 4 hours or later | Compensation: £520
+- Length of flight: Long-haul (over 3,500 km) | Length of disruption: Depart less than 1 hour before the original flight and arrive less than 4 hours later | Compensation: £260
+
+=== uk-014 | p.5 | 4. What If Things Go Wrong? (Core Passenger Rights) > 4.3 Cancelled flights > Compensation for less than 7 days' notice:
+- Length of flight: Short-haul (under 1,500 km) | Length of disruption: 2 hours or more at final destination | Compensation: £220
+- Length of flight: Medium-haul (1,500 to 3,500 km) | Length of disruption: 3 hours or more at final destination | Compensation: £350
+- Length of flight: Long-haul (over 3,500 km) | Length of disruption: 4 hours or more at final destination | Compensation: £520
+- Length of flight: Long-haul (over 3,500 km) | Length of disruption: Less than 4 hours at final destination | Compensation: £260
+
+=== uk-015 | p.6 | 4. What If Things Go Wrong? (Core Passenger Rights) > 4.4 Extraordinary circumstances
+- Delays or cancellations caused by something outside the airline's control, where the airline took all reasonable steps to avoid the disruption, are "extraordinary circumstances". No compensation is due in these cases, although the refund and re-routing rights still apply.
+- Examples include bad weather, air traffic control decisions, natural disasters, a bird strike and political instability. There is no definitive list.
+- If unsure of the cause, the passenger should ask the airline first.
+
+=== uk-016 | p.6 | 4. What If Things Go Wrong? (Core Passenger Rights) > 4.5 Denied boarding (overbooking)
+- If too many passengers turn up, airlines must first ask for volunteers to give up their seats in exchange for agreed benefits (for example vouchers).
+- If not enough volunteers come forward, passengers may be "bumped". In that case, the passenger is entitled to:
+- a choice between a refund within 7 days or re-routing under similar conditions;
+- care and support (meals, refreshments and overnight accommodation if needed), provided they checked in on time;
+- compensation.
+
+=== uk-017 | p.6 | 4. What If Things Go Wrong? (Core Passenger Rights) > 4.5 Denied boarding (overbooking) > Compensation for denied boarding:
+- Length of flight: Short-haul (under 1,500 km) | Length of disruption: Arrive 2 hours or more later | Compensation: £220
+- Length of flight: Short-haul (under 1,500 km) | Length of disruption: Arrive less than 2 hours later | Compensation: £110
+- Length of flight: Medium-haul (1,500 to 3,500 km) | Length of disruption: Arrive 3 hours or more later | Compensation: £350
+- Length of flight: Medium-haul (1,500 to 3,500 km) | Length of disruption: Arrive less than 3 hours later | Compensation: £175
+- Length of flight: Long-haul (over 3,500 km) | Length of disruption: Arrive 4 hours or more later | Compensation: £520
+- Length of flight: Long-haul (over 3,500 km) | Length of disruption: Arrive less than 4 hours later | Compensation: £260
+
+=== uk-018 | p.6 | 4. What If Things Go Wrong? (Core Passenger Rights) > 4.6 Package holidays
+- Passengers who booked a package that includes a flight keep the flight rights listed above against the airline.
+- If a flight is cancelled or delayed, the airline may contact the package organiser. Passengers who are contacted directly should inform the organiser of any alternatives offered.
+- If the holiday is cancelled or significantly changed, the package organiser must offer a refund. It may also offer an equivalent or higher quality package, or a lower quality package at a reduced price.
+- Passengers should tell the package organiser about any disruption immediately.
+
+=== uk-019 | p.7 | 4. What If Things Go Wrong? (Core Passenger Rights) > 4.7 Missed connecting flights
+- Applies when the connecting flights are on one booking (one reservation) and the passenger missed the connection because of a delay or cancellation of the preceding flight, or a delay in accessibility assistance.
+- The airline should help arrange an alternative flight.
+- If the flights are on separate bookings, the airlines may not be able to help.
+
+=== uk-020 | p.7 | 4. What If Things Go Wrong? (Core Passenger Rights) > 4.8 Baggage: lost, damaged or delayed
+- Report damaged or missing baggage to the airline at the baggage desk on arrival.
+- Delayed baggage: report it immediately, provide the baggage tag receipt, and keep receipts for essentials (toiletries, underwear, laundry). Many airlines reimburse these costs.
+- Written claim deadlines: 7 days for damaged baggage; 21 days for delayed baggage. A bag is considered irretrievably lost after 21 days of searching, after which a claim can be made.
+- Airline liability is limited, depending on the value of the lost baggage, to around £1,300.
+- The passenger must prove the value of the baggage with proof of purchase. Depreciation is applied at the airline's discretion.
+
+=== uk-021 | p.7 | 4. What If Things Go Wrong? (Core Passenger Rights) > 4.9 Mobility equipment damaged or lost
+- Report it immediately to the airline and airport so they can arrange temporary equipment, onward transport, repairs or compensation.
+- Take photos of the equipment before loading and of any damage.
+- Compensation for lost or damaged wheelchairs or mobility equipment is limited to around £1,300.
+
+=== uk-022 | p.8 | 4. What If Things Go Wrong? (Core Passenger Rights) > 4.10 Airline or package organiser insolvency
+- Protection depends on how the flight was bought (separately or as part of a package) and on the payment method.
+- ATOL-protected passengers who have not yet travelled can apply to the CAA for a refund. Passengers abroad may get help returning to the UK from the CAA.
+- Passengers who paid by credit card (over £100) may be protected under the Consumer Credit Act. Other card payments may be covered by chargeback.
+- Travel insurance may cover airline failure for flights that are not ATOL-protected.
+- Complaints about banks, card issuers or insurers can be taken to the Financial Ombudsman Service: https://www.financial-ombudsman.org.uk
+
+=== uk-023 | p.8 | 4. What If Things Go Wrong? (Core Passenger Rights) > 4.11 How to make a claim
+- There is no standard claims process. Contact the airline directly.
+- Provide as much detail as possible: flight number, booking reference, departure and arrival airports, where the disruption occurred, and the length of delay.
+- Large disruptions may slow claim processing.
+- If a claim is refused, the airline should explain why.
+
+=== uk-024 | p.8 | 4. What If Things Go Wrong? (Core Passenger Rights) > 4.12 Complaints and dispute resolution
+Step 1: Complain to the airline or airport (or the travel agent or tour operator, if booked through one). Use the airline's complaints process. The response should arrive within 8 weeks, or a holding reply if further investigation is needed.
+
+=== uk-025 | p.8 | 4. What If Things Go Wrong? (Core Passenger Rights) > 4.12 Complaints and dispute resolution > Step 2: If unsatisfied, or no reply within 8 weeks, use one of these routes:
+1. Alternative Dispute Resolution (ADR): most UK airlines and some airports are members of an ADR scheme. An ADR decision is binding on the airline or airport if the passenger accepts it. ADR covers denied boarding, delay, cancellation, baggage damage or loss, problems faced by disabled passengers, and general disputes about misleading information or breach of terms. The CAA publishes a list of members: https://www.caa.co.uk/passengers/resolving-travel-problems/how-the-caa-can-help/alternative-dispute-resolution
+2. Civil Aviation Authority Passenger Advice and Complaints Team (PACT): if the airline or airport has no ADR agreement. PACT can decide whether a claim is valid and take it up with the airline, but its decisions are not legally binding. Guidance: https://www.caa.co.uk/Passengers/Resolving-travel-problems/How-the-CAA-can-help/Tips-on-complaining
+3. Consumer Council for Northern Ireland: for flights to and from Northern Ireland. https://www.consumercouncil.org.uk (0800 121 6022)
+4. ABTA ADR scheme: for disputes with an ABTA-member travel agent or tour operator. https://www.abta.com/help-and-complaints/customer-support/resolving-disputes
+5. Citizens Advice: for travel agents or tour operators that are not ABTA members, and for legal advice. https://www.citizensadvice.org.uk
+Step 3: Court action. If the dispute cannot be resolved through the above, the passenger may take the case to court. Court claims can be costly and time-consuming, so legal advice is recommended.
+
+=== uk-026 | p.9 | 5. Accessibility: Support for Disabled Passengers and Passengers with Reduced Mobility (PRM) > 5.1 Legal basis
+- Disabled passengers and passengers with reduced mobility have rights under UK law, covering all disabled passengers and those whose mobility is reduced when travelling by air.
+- An airline cannot refuse to carry a passenger because of their disability, unless there are justified reasons (for example safety, or the aircraft's size or doors). In that case the airline must explain the reasons.
+- Essential flight information must be provided in an accessible format, such as braille, audio or large print.
+
+=== uk-027 | p.9 | 5. Accessibility: Support for Disabled Passengers and Passengers with Reduced Mobility (PRM) > 5.2 Free assistance
+Disabled passengers and passengers with reduced mobility are entitled to free assistance from arrival at the airport until leaving the aircraft at the destination. This can include:
+- help from the car park or drop-off point to the terminal;
+- help with check-in, bag drop and self-service kiosks;
+- help moving through the airport, including security and the departure gate;
+- boarding, getting into the seat, and assistance during the flight;
+- help getting off the aircraft and transferring between flights.
+Airline staff will help with moving to toilet facilities but cannot assist inside the toilet. A companion may be required on some flights as a safety measure. The companion must buy their own ticket.
+Assistance is available for older people, pregnant women who are less mobile, people with temporary conditions, physical or non-visible disabilities, and chronic health conditions. Medical evidence should not be requested for assistance, although proof of fitness to fly may be requested for some conditions.
+
+=== uk-028 | p.10 | 5. Accessibility: Support for Disabled Passengers and Passengers with Reduced Mobility (PRM) > 5.3 How to arrange assistance
+- Notify the airline as soon as possible after booking, and at least 48 hours before travel if possible.
+- Specify the assistance needed at the airport and on board, including whether a wheelchair is needed.
+- Tell the airline about battery-powered mobility aids and assistance dogs.
+- Assistance can also be requested through a travel agent or tour operator.
+- Request assistance at the destination as well, since the airline will arrange it.
+- Assistance points at airports have a disability logo and a buzzer or phone; some airports offer messaging contact.
+
+=== uk-029 | p.10 | 5. Accessibility: Support for Disabled Passengers and Passengers with Reduced Mobility (PRM) > 5.4 Mobility equipment
+- Up to 2 items of mobility equipment are carried free of charge, including a battery-powered mobility aid. This does not count toward the baggage allowance.
+- Provide the airline with weight, dimensions, battery type and removable parts in advance.
+- Pack removable parts as carry-on.
+- Consider travel insurance for mobility equipment.
+
+=== uk-030 | p.10 | 5. Accessibility: Support for Disabled Passengers and Passengers with Reduced Mobility (PRM) > 5.5 Medical equipment and medication
+- Passengers may carry as much medication as needed, although a doctor's certificate may be requested.
+- Declare needles, syringes or larger liquid quantities at security.
+- Some medical devices (for example crutches, CPAP machines, nebulisers, portable dialysis machines) may be taken on board. The airline confirms what goes on board and what goes in the hold.
+- Oxygen policies vary by airline and may involve a charge. Check before travel.
+
+=== uk-031 | p.11 | 5. Accessibility: Support for Disabled Passengers and Passengers with Reduced Mobility (PRM) > 5.6 Assistance dogs
+- Airlines must allow recognised assistance dogs in the cabin free of charge.
+- The dog must meet certain criteria, and the passenger must provide certified documentary evidence.
+- Dogs usually sit on the floor in front of the seat. Contact the airline if this is not possible (for example, for large breeds).
+- Check the airline's animal travel policy and the rules for the country travelled to or from.
+
+=== uk-032 | p.11 | 5. Accessibility: Support for Disabled Passengers and Passengers with Reduced Mobility (PRM) > 5.7 Other support
+- Non-visible disabilities: an optional lanyard or badge can alert staff that extra support may be needed.
+- Food allergies: tell the airline when booking. Airlines may not guarantee allergen-free food.
+- Seating: airlines must make reasonable efforts to meet seating needs at no extra charge, subject to safety requirements (for example, a passenger may not be seated in an emergency exit row). Passengers with a companion will be seated next to them where possible.
+- Sensory sensitivity: check airport websites for quiet rooms and sensory-friendly routes.
+
+=== uk-033 | p.11 | 5. Accessibility: Support for Disabled Passengers and Passengers with Reduced Mobility (PRM) > 5.8 Arrival
+- On arrival, wheelchairs and mobility aids should be returned at the cabin door, unless the passenger asked to collect them at baggage claim.
+- Speak to cabin crew before leaving the aircraft if assistance was requested. Crew may ask the passenger to wait while arrangements are made.
+- Assistance on arrival can include disembarkation, moving to baggage reclaim, immigration and customs, and moving to a designated point.
